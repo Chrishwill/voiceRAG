@@ -1,3 +1,4 @@
+
 # VoiceRAG
 
 > A multilingual, voice-enabled Retrieval-Augmented Generation system for conversational document Q&A — supporting Hindi, English, and Indian regional languages.
@@ -454,3 +455,4 @@ docker compose logs -f voicerag | grep "\[BackgroundEval\]\|\[EvalRunner\]\|\[Ju
 - User's are allowed to upload max of `3 files each of 50MB max` per session
 - Major latency contributor is `Embedding Serice` as it's relied on `HF_INFERENCE_PROVIDER` which goes through network and have latency so `24-28s (see attached logs)`, This can be significantly brought down by self-hosting the `Embedding Model` on Nvidia GPU
 - The retrieval performance also seems to be Good, and latency depends on the size of content present in the files. I have tested it on research paper latency seem to be `3-5s` but thanks to streaming `User Perceieved latency seems negligible`
+
